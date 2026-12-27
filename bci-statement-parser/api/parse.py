@@ -16,8 +16,8 @@ NAT = re.compile(
 )
 
 INT = re.compile(
-    r"(?P<ref>\d{4}\s\d{20,})\s+(?P<date>\d{2}/\d{2}/\d{2})\s+(?P<desc>.+?)\s+"
-    r"(?P<country>[A-Z]{2})?\s+(?P<orig>[\d.]+,\d{2})\s+(?P<usd>-?[\d.]*,\d{2})$"
+    r"(?P<ref>\d{4}\s\d{20,})\s+(?P<date>\d{2}/\d{2}/\d{2})\s+(?P<desc>.+?)"
+    r"(?:\s+(?P<country>[A-Z]{2}))?\s+(?P<orig>[\d.]+,\d{2})\s+(?P<usd>-?[\d.]*,\d{2})$"
 )
 
 TOTAL_PATTERNS = [
