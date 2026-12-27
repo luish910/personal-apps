@@ -14,9 +14,10 @@ NAT = re.compile(
     r"(?P<desc>.+?)\s+\$(?P<amt>-?[\d.]+)\s+\$(?P<total>-?[\d.]+)\s+"
     r"(?P<cuota>\d{2}/\d{2})\s+\$(?P<monthly>-?[\d.]+)$"
 )
+
 INT = re.compile(
     r"(?P<ref>\d{4}\s\d{20,})\s+(?P<date>\d{2}/\d{2}/\d{2})\s+(?P<desc>.+?)\s+"
-    r"(?P<country>[A-Z]{2})\s+(?P<orig>[\d.]+,\d{2})\s+(?P<usd>-?[\d.]*,\d{2})$"
+    r"(?P<country>[A-Z]{2})?\s+(?P<orig>[\d.]+,\d{2})\s+(?P<usd>-?[\d.]*,\d{2})$"
 )
 
 TOTAL_PATTERNS = [
